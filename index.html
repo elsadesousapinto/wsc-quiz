@@ -13,127 +13,120 @@
 <!-- ============================================================= -->
 <script id="wsc-data">
 const META = {
-  weekOf: "7 – 11 December 2026",
-  topic:  "Don't Eat the Marshmallow – Joachim de Posada"
+  weekOf: "14 – 18 December 2026",
+  topic:  "The Happy Secret to Better Work – Shawn Achor"
 };
 
 const ITEMS = [
   {
     cat: "STRUCTURE",
-    word: "I like reading · I enjoy travelling",
-    def: "After like, love, enjoy, hate and can't stand, the next verb is usually in the ing form when we talk about things we like doing in general. Enjoy always takes ing: never I enjoy to travel.",
-    example: "I love travelling for work, but I really enjoy reading on the plane."
+    word: "He is 30 (years old)",
+    def: "In English we use be with age, never have. Not he has 30 years, but he is 30, or he is 30 years old.",
+    example: "Our new team lead is only 32, but she has ten years of experience."
   },
   {
     cat: "STRUCTURE",
-    word: "to be · to stay",
-    def: "Both can be ficar in Portuguese. Be is for a state or condition (I like being with my family). Stay means to remain in a place or for a time (I stay at a hotel, I'd rather stay at home tonight).",
-    example: "I like being part of this team, so I'm staying at the office late to finish the report."
-  },
-  {
-    cat: "VOCABULARY",
-    word: "to fast · fasting",
-    def: "Jejuar, jejum. Not eating for a period of time. Instead of it's difficult for me to stay without eating, say it's difficult for me to fast, or to go without food.",
-    example: "Intermittent fasting doesn't work for everyone: some people find it hard to fast in the morning."
+    word: "to regret not having done something",
+    def: "Arrepender-se de não ter feito. After regret, use not having + past participle to talk about something you didn't do in the past.",
+    example: "Many people regret not having spent more time with their family and friends."
   },
   {
     cat: "EXPRESSION",
-    word: "to stick to the rules · to abide by the rules",
-    def: "Cumprir as regras. Both mean to follow the rules. Stick to is everyday English; abide by is more formal and always takes by.",
-    example: "All suppliers must abide by our code of conduct, and the team sticks to the deadlines."
-  },
-  {
-    cat: "STRUCTURE",
-    word: "stop doing · stop to do",
-    def: "Stop + ing means you no longer do something (I stopped eating sweets). Stop + to means you interrupt one activity to do another (I stopped to fill up the tank).",
-    example: "I stopped checking emails at night, and on the way home I stopped to buy some bread."
+    word: "at the end of the day",
+    def: "Ao fim do dia. Not the final of the day. It also means in the end, when everything is considered.",
+    example: "At the end of the day I'm tired, but at the end of the day, the project was a success."
   },
   {
     cat: "VOCABULARY",
-    word: "a study was done · to make lunch",
-    def: "Do is for activities and tasks (do a study, do research, do a project). Make is for creating or producing something (make lunch, make a decision, make a proposal).",
-    example: "The study was done in the 1960s, and the results made a big impression."
-  },
-  {
-    cat: "EXPRESSION",
-    word: "to quit · to give up",
-    def: "Desistir. Both mean to stop trying. Give up is the most common; quit is also used for jobs and habits (quit smoking, quit my job).",
-    example: "The project was hard, but the team didn't give up until the client signed."
-  },
-  {
-    cat: "STRUCTURE",
-    word: "I wouldn't have eaten it",
-    def: "For an imaginary situation in the past: would have + past participle. Very close to the Portuguese não o teria comido.",
-    example: "If I had known about the delay, I wouldn't have booked that flight."
+    word: "stressed · stressful",
+    def: "Stressed describes how a person feels (stressado). Stressful describes a situation that causes stress (stressante).",
+    example: "December is a stressful month, so a lot of people feel stressed before the holidays."
   },
   {
     cat: "VOCABULARY",
-    word: "successful people · success",
-    def: "Success is the noun (o sucesso); successful is the adjective (bem sucedido). So successful people, a successful project, never success people.",
-    example: "Successful people are often good at waiting for the right moment."
+    word: "to calm · to calm down",
+    def: "To calm someone is to make them calmer in general. To calm down is for a moment of excitement or anger: calm down, it's fine!",
+    example: "A short walk at lunchtime calms me. When the client got angry, I helped him calm down."
+  },
+  {
+    cat: "VOCABULARY",
+    word: "chores · tasks",
+    def: "Both are things you have to do. Chores are usually jobs at home (washing up, cleaning); tasks is the general word, often used at work.",
+    example: "At the weekend I do the household chores; on Monday I plan my tasks for the week."
   },
   {
     cat: "EXPRESSION",
-    word: "delayed gratification · to set up",
-    def: "Delayed gratification is choosing a bigger reward later instead of a small one now. To set up means to organise or install something new (configurar, montar).",
-    example: "Saving for a year is delayed gratification. We set up the new system between the two hospitals last month."
+    word: "to exchange presents",
+    def: "Trocar prendas: I give you one, you give me one. Change is to replace one thing with another (change your shirt, change the date).",
+    example: "In our team we exchange small presents at Christmas instead of buying one for everyone."
+  },
+  {
+    cat: "EXPRESSION",
+    word: "a tight schedule",
+    def: "Um horário apertado: very little free time between things. Not a short schedule.",
+    example: "We're on a tight schedule this week, so let's keep the meeting to 30 minutes."
+  },
+  {
+    cat: "EXPRESSION",
+    word: "time goes slowly · time feels slower",
+    def: "O tempo passa devagar. Use go or pass with time: time goes by quickly, time passes slowly.",
+    example: "In the countryside time feels slower, and that helps me rest before a busy month."
   }
 ];
 
-// 8 questions: 5 kind:"mc" (multiple choice) + 3 kind:"gap" (gap fill).
 const QUESTIONS = [
   {
     tag:"STRUCTURE", kind:"mc",
-    q:"In my free time I enjoy ___ crime novels.",
-    options:["to read","reading","read"],
+    q:"My manager ___ 45 next month.",
+    options:["has","is","makes"],
     answer:1,
-    feedback:"Reading. Enjoy always takes the ing form, and like and love usually do too for general preferences."
+    feedback:"Is. In English we use be with age: she is 45, he is 30 years old."
   },
   {
     tag:"STRUCTURE", kind:"mc",
-    q:"It's raining, so I'd rather ___ at home tonight.",
-    options:["stay","be stay","staying"],
-    answer:0,
-    feedback:"Stay. To remain in a place: stay at home, stay at a hotel. Be is for a state: I like being with my family."
-  },
-  {
-    tag:"EXPRESSION", kind:"mc",
-    q:"All employees must abide ___ the company's safety rules.",
-    options:["to","by","with"],
-    answer:1,
-    feedback:"By. Abide by the rules (formal) means the same as stick to the rules (everyday English)."
+    q:"Looking back, I regret not ___ more time with my team.",
+    options:["spend","to spend","having spent"],
+    answer:2,
+    feedback:"Having spent. After regret, not having + past participle talks about something you didn't do in the past."
   },
   {
     tag:"VOCABULARY", kind:"mc",
-    q:"The research was ___ by a team at Stanford University.",
-    options:["made","done","created"],
+    q:"The last week before a deadline is always very ___.",
+    options:["stressed","stressful","stressing"],
     answer:1,
-    feedback:"Done. We do a study, do research, do a project. Make is for producing something: make lunch, make a decision."
+    feedback:"Stressful. Situations are stressful; people feel stressed."
   },
   {
-    tag:"STRUCTURE", kind:"mc",
-    q:"Which sentence means you no longer drink coffee?",
-    options:["I stopped to drink coffee.","I stopped drinking coffee.","I stopped drink coffee."],
+    tag:"VOCABULARY", kind:"mc",
+    q:"Which word do we normally use for jobs at home, like cleaning and washing up?",
+    options:["chores","tasks","works"],
+    answer:0,
+    feedback:"Chores. Tasks is more general and common at work; chores are usually the jobs at home."
+  },
+  {
+    tag:"EXPRESSION", kind:"mc",
+    q:"At Christmas our family only ___ presents for the children.",
+    options:["changes","exchanges","switches"],
     answer:1,
-    feedback:"I stopped drinking coffee. Stop + to means you paused one thing to do another: I stopped to drink a coffee."
-  },
-  {
-    tag:"STRUCTURE", kind:"gap",
-    q:"Complete: If I had been five, I wouldn't have ___ the marshmallow. (eat)",
-    accept:["eaten"],
-    feedback:"Eaten. Would have + past participle for an imaginary past: I wouldn't have eaten it."
-  },
-  {
-    tag:"VOCABULARY", kind:"gap",
-    q:"Complete: She runs a very ___ consulting business. (adjective from success)",
-    accept:["successful"],
-    feedback:"Successful. Success is the noun; successful is the adjective: successful people, a successful project."
+    feedback:"Exchanges. To exchange is to give and receive. Change means to replace one thing with another."
   },
   {
     tag:"EXPRESSION", kind:"gap",
-    q:"Complete: The project was hard, but we didn't give ___. (desistir)",
-    accept:["up"],
-    feedback:"Up. To give up means to stop trying. You can also say quit."
+    q:"Complete: I answer emails all day, so at the ___ of the day I'm exhausted.",
+    accept:["end"],
+    feedback:"End. At the end of the day, never at the final of the day."
+  },
+  {
+    tag:"EXPRESSION", kind:"gap",
+    q:"Complete: We have a very ___ schedule this week: meetings from 9 to 6. (apertado)",
+    accept:["tight"],
+    feedback:"Tight. A tight schedule leaves very little free time."
+  },
+  {
+    tag:"VOCABULARY", kind:"gap",
+    q:"Complete: The client was very angry, so I tried to help him calm ___.",
+    accept:["down"],
+    feedback:"Down. Calm down is for a moment of anger or excitement; calm on its own is more general."
   }
 ];
 </script>
