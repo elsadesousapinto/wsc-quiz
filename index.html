@@ -13,120 +13,126 @@
 <!-- ============================================================= -->
 <script id="wsc-data">
 const META = {
-  weekOf: "14 – 18 December 2026",
-  topic:  "The Happy Secret to Better Work – Shawn Achor"
+  weekOf: "21 – 25 December 2026",
+  topic:  "2026 → 2027: looking back, looking ahead"
 };
 
 const ITEMS = [
   {
     cat: "STRUCTURE",
-    word: "He is 30 (years old)",
-    def: "In English we use be with age, never have. Not he has 30 years, but he is 30, or he is 30 years old.",
-    example: "Our new team lead is only 32, but she has ten years of experience."
+    word: "I didn't have (not I haven't any)",
+    def: "When have is the main verb, the past negative uses did as the auxiliary: I didn't have, we didn't have. Não tive.",
+    example: "I didn't have any major problems with the project this year."
   },
   {
     cat: "STRUCTURE",
-    word: "to regret not having done something",
-    def: "Arrepender-se de não ter feito. After regret, use not having + past participle to talk about something you didn't do in the past.",
-    example: "Many people regret not having spent more time with their family and friends."
+    word: "told (past of tell)",
+    def: "Tell is irregular: tell, told, told. When you tell a story about the past, keep every verb in the past.",
+    example: "Last spring my manager told me to take a few days off, and it was the right call."
+  },
+  {
+    cat: "STRUCTURE",
+    word: "5th grade",
+    def: "School years in English use an ordinal number + grade (or year in the UK): 5th grade, 10th grade. Not 5th year grades.",
+    example: "My nephew started 5th grade this year and has a lot more homework."
   },
   {
     cat: "EXPRESSION",
-    word: "at the end of the day",
-    def: "Ao fim do dia. Not the final of the day. It also means in the end, when everything is considered.",
-    example: "At the end of the day I'm tired, but at the end of the day, the project was a success."
+    word: "to go back to work · to return to work",
+    def: "Voltar ao trabalho. We return to work or go back to work, never return at work.",
+    example: "After two weeks of holiday, it takes a few days to go back to work at full speed."
+  },
+  {
+    cat: "EXPRESSION",
+    word: "lying down on the sofa",
+    def: "Deitado no sofá. To lie down is the action; lying down describes the position. Note the preposition: on the sofa.",
+    example: "I spent the whole Sunday lying down on the sofa with a good book."
+  },
+  {
+    cat: "EXPRESSION",
+    word: "once a year · once every two years",
+    def: "Uma vez por ano, de dois em dois anos. Use once a + period, or once every + number + period.",
+    example: "We have a big team event once a year and an offsite once every two years."
+  },
+  {
+    cat: "EXPRESSION",
+    word: "mainly in relation to · in what concerns",
+    def: "Principalmente no que diz respeito a. A neat way to narrow down where the difference is.",
+    example: "The new system is better, mainly in relation to speed."
   },
   {
     cat: "VOCABULARY",
-    word: "stressed · stressful",
-    def: "Stressed describes how a person feels (stressado). Stressful describes a situation that causes stress (stressante).",
-    example: "December is a stressful month, so a lot of people feel stressed before the holidays."
+    word: "useless · useful",
+    def: "The suffix -less means without (useless: sem utilidade); -ful means full of (useful: muito útil). Try careless/careful, helpless/helpful.",
+    example: "The old report was useless, but the new dashboard is really useful."
   },
   {
     cat: "VOCABULARY",
-    word: "to calm · to calm down",
-    def: "To calm someone is to make them calmer in general. To calm down is for a moment of excitement or anger: calm down, it's fine!",
-    example: "A short walk at lunchtime calms me. When the client got angry, I helped him calm down."
+    word: "old age",
+    def: "Velhice. Not aged. We prepare for old age, plan for retirement.",
+    example: "Saving a little every month is a good way to prepare for old age."
   },
   {
     cat: "VOCABULARY",
-    word: "chores · tasks",
-    def: "Both are things you have to do. Chores are usually jobs at home (washing up, cleaning); tasks is the general word, often used at work.",
-    example: "At the weekend I do the household chores; on Monday I plan my tasks for the week."
-  },
-  {
-    cat: "EXPRESSION",
-    word: "to exchange presents",
-    def: "Trocar prendas: I give you one, you give me one. Change is to replace one thing with another (change your shirt, change the date).",
-    example: "In our team we exchange small presents at Christmas instead of buying one for everyone."
-  },
-  {
-    cat: "EXPRESSION",
-    word: "a tight schedule",
-    def: "Um horário apertado: very little free time between things. Not a short schedule.",
-    example: "We're on a tight schedule this week, so let's keep the meeting to 30 minutes."
-  },
-  {
-    cat: "EXPRESSION",
-    word: "time goes slowly · time feels slower",
-    def: "O tempo passa devagar. Use go or pass with time: time goes by quickly, time passes slowly.",
-    example: "In the countryside time feels slower, and that helps me rest before a busy month."
+    word: "weightlifting · muscle mass",
+    def: "Musculação (one word: weightlifting) and massa muscular (muscle mass, not muscle mess).",
+    example: "A bit of weightlifting twice a week helps you keep your muscle mass as you get older."
   }
 ];
 
 const QUESTIONS = [
   {
     tag:"STRUCTURE", kind:"mc",
-    q:"My manager ___ 45 next month.",
-    options:["has","is","makes"],
+    q:"Last year we ___ enough people in the team.",
+    options:["haven't","didn't have","hadn't any"],
     answer:1,
-    feedback:"Is. In English we use be with age: she is 45, he is 30 years old."
+    feedback:"Didn't have. With have as the main verb, the past negative uses did: we didn't have."
   },
   {
     tag:"STRUCTURE", kind:"mc",
-    q:"Looking back, I regret not ___ more time with my team.",
-    options:["spend","to spend","having spent"],
+    q:"Yesterday my colleague ___ me about the new client.",
+    options:["tell","telled","told"],
     answer:2,
-    feedback:"Having spent. After regret, not having + past participle talks about something you didn't do in the past."
-  },
-  {
-    tag:"VOCABULARY", kind:"mc",
-    q:"The last week before a deadline is always very ___.",
-    options:["stressed","stressful","stressing"],
-    answer:1,
-    feedback:"Stressful. Situations are stressful; people feel stressed."
-  },
-  {
-    tag:"VOCABULARY", kind:"mc",
-    q:"Which word do we normally use for jobs at home, like cleaning and washing up?",
-    options:["chores","tasks","works"],
-    answer:0,
-    feedback:"Chores. Tasks is more general and common at work; chores are usually the jobs at home."
+    feedback:"Told. Tell is irregular: tell, told, told. Keep the past going all the way through the story."
   },
   {
     tag:"EXPRESSION", kind:"mc",
-    q:"At Christmas our family only ___ presents for the children.",
-    options:["changes","exchanges","switches"],
+    q:"After the holidays I'm happy to ___ work.",
+    options:["return at","go back to","come back at"],
     answer:1,
-    feedback:"Exchanges. To exchange is to give and receive. Change means to replace one thing with another."
+    feedback:"Go back to (or return to). Never return at work."
+  },
+  {
+    tag:"VOCABULARY", kind:"mc",
+    q:"This checklist saves me a lot of time. It's really ___.",
+    options:["useful","useless","usefull"],
+    answer:0,
+    feedback:"Useful: full of use, with one l. Useless means without any use."
+  },
+  {
+    tag:"EXPRESSION", kind:"mc",
+    q:"We go on a long trip ___ two years.",
+    options:["once a","once every","one each"],
+    answer:1,
+    feedback:"Once every two years. Once a year, but once every + number + period."
+  },
+  {
+    tag:"STRUCTURE", kind:"gap",
+    q:"Complete: My daughter starts 5th ___ in September.",
+    accept:["grade"],
+    feedback:"Grade. Ordinal number + grade: 5th grade, 10th grade."
   },
   {
     tag:"EXPRESSION", kind:"gap",
-    q:"Complete: I answer emails all day, so at the ___ of the day I'm exhausted.",
-    accept:["end"],
-    feedback:"End. At the end of the day, never at the final of the day."
-  },
-  {
-    tag:"EXPRESSION", kind:"gap",
-    q:"Complete: We have a very ___ schedule this week: meetings from 9 to 6. (apertado)",
-    accept:["tight"],
-    feedback:"Tight. A tight schedule leaves very little free time."
+    q:"Complete: I was so tired that I spent the evening lying ___ on the sofa.",
+    accept:["down"],
+    feedback:"Down. Lying down on the sofa describes the position."
   },
   {
     tag:"VOCABULARY", kind:"gap",
-    q:"Complete: The client was very angry, so I tried to help him calm ___.",
-    accept:["down"],
-    feedback:"Down. Calm down is for a moment of anger or excitement; calm on its own is more general."
+    q:"Complete: Many people start investing early to prepare for old ___. (velhice)",
+    accept:["age"],
+    feedback:"Age. Old age is velhice; prepare for old age, plan for retirement."
   }
 ];
 </script>
